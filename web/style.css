@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#0a0e16;
+  --card:#121928;
+  --line:#27344f;
+  --text:#e8eef8;
+  --muted:#98aecf;
+  --accent:#4cc9f0;
+}
+html,body{margin:0;padding:0;min-height:100%;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;overflow-x:hidden}
+.topbar{max-width:1240px;margin:0 auto;padding:12px 16px 6px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.topbar h1{margin:0;font-size:20px;color:var(--accent)}
+.topbar p{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;border:1px solid var(--line);background:#172034}
+.pill-ok{border-color:#267355;color:#7cf0be;background:#102b22}
+.pill-warn{border-color:#785d22;color:#ffd875;background:#29200e}
+.pill-muted{color:var(--muted)}
+
+.grid{max-width:1240px;margin:0 auto;padding:10px 16px 24px;display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.card h2{margin:0;font-size:15px;color:#93d5ff}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+
+.drop-zone{border:2px dashed #3d527d;border-radius:10px;padding:22px 14px;text-align:center;background:#0e1422;display:flex;flex-direction:column;align-items:center;gap:8px;transition:border-color 120ms,background 120ms}
+.drop-zone.drag{border-color:var(--accent);background:#122038}
+.drop-title{font-weight:700;font-size:14px}
+.drop-sub{font-size:12px;color:var(--muted);line-height:1.5}
+.file-btn{display:inline-block;margin-top:4px;padding:7px 14px;border-radius:7px;background:#244b85;color:#fff;font-size:12px;font-weight:700;cursor:pointer}
+
+.opts-row{display:grid;grid-template-columns:1.3fr 0.7fr;gap:10px}
+@media(max-width:520px){.opts-row{grid-template-columns:1fr}}
+.opt{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted)}
+select,input[type="text"],textarea{background:#0b101b;color:var(--text);border:1px solid #334366;border-radius:6px;padding:7px 8px;font-size:13px;width:100%;min-width:0}
+
+.paste-box{background:#0e1422;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.paste-box summary{cursor:pointer;font-size:12px;font-weight:700;color:#b8cbe8}
+.paste-box[open]{display:flex;flex-direction:column;gap:8px}
+.paste-box textarea{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+
+.budget-bar-wrap{display:flex;flex-direction:column;gap:4px}
+.budget-label{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.budget-track{height:8px;border-radius:999px;background:#090d16;border:1px solid #26324c;overflow:hidden}
+.budget-fill{height:100%;width:5%;background:linear-gradient(90deg,#38d399,#4cc9f0);transition:width 150ms}
+
+.song-list{display:flex;flex-direction:column;gap:6px;max-height:220px;overflow:auto}
+.song-item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;background:#0e1422;border:1px solid #283552;border-radius:8px}
+.song-info{min-width:0}
+.song-title{font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.song-meta{font-size:11px;color:var(--muted);margin-top:2px}
+.song-actions{display:flex;gap:6px;flex-shrink:0}
+.audio-bar{width:100%;height:34px}
+
+.hw-box{background:#0e1422;border:1px solid #283552;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.port-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.port-row label{font-size:12px;color:var(--muted)}
+.port-row select{flex:1;min-width:160px}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border-radius:7px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;border:1px solid transparent;white-space:nowrap}
+.btn:disabled{opacity:0.5;cursor:not-allowed}
+.btn-pri{background:#2563eb;color:#fff;border-color:#60a5fa}
+.btn-sec{background:#1b2439;color:var(--text);border-color:#3a4b73}
+.log-box{margin:0;padding:8px 10px;background:#080b13;border:1px solid #232e48;border-radius:7px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.45;color:#cbd7ea;max-height:130px;overflow:auto;white-space:pre-wrap;word-break:break-word}
