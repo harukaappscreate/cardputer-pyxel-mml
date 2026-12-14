@@ -55,6 +55,8 @@ arduino-cli lib install M5Cardputer
 
 ## 注意
 
+- 非公式です。Pyxel や M5Stack の公式のものではありません。
+- 無保証です。自己責任でお使いください。書き込むと、Cardputer-Adv の今のファームは置き換わります。元に戻すときは、M5Burner などで M5Stack の公式ファームを書き直してください
 - 曲の権利は、元の曲の作者のものです。人の曲を変換して配るときは、元の曲の決まりを確かめてください。`.s3m` を「完全純 MML」などで変換すると、元の曲の音の波形もそのまま入ります
 - くり返し ON のとき、チャンネルはそれぞれの長さでくり返します（Pyxel と同じ）
 - 音が重い曲は、画面上の `C:` の数字（音の計算の重さ）が大きくなります
@@ -88,4 +90,4 @@ A player for **M5Stack Cardputer-Adv** that plays Pyxel MML (Pyxel 3.0.5 compati
 - Needs a Mac, Node.js, arduino-cli, the M5Stack board package (`m5stack:esp32`) and the M5Cardputer library.
 - The two demo songs are original.
 
-License: MIT (Copyright (c) 2026 haruka_apps). The sound follows Pyxel 3.0.5 (MIT, Takashi Kitao). Four unchanged files from Pyxel MIDI to MML (MIT, same author) are in `vendor/`. See `THIRD_PARTY_NOTICES.md`. Not an official Pyxel or M5Stack product.
+License: MIT (Copyright (c) 2026 haruka_apps). The sound follows Pyxel 3.0.5 (MIT, Takashi Kitao). Four unchanged files from Pyxel MIDI to MML (MIT, same author) are in `vendor/`. See `THIRD_PARTY_NOTICES.md`. Not an official Pyxel or M5Stack product. No warranty; use at your own risk. Flashing replaces the current Cardputer-Adv firmware; to go back, write the official M5Stack firmware with M5Burner or similar.
